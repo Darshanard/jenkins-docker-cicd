@@ -1,11 +1,329 @@
 
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My DevOps Project</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The DevSecOps Lab</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            background: #111c32;
+            border-bottom: 1px solid #26344d;
+        }
+
+        .logo {
+            font-size: 23px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        .logo span {
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            text-align: center;
+            padding: 95px 20px 70px;
+            background:
+                radial-gradient(circle at 20% 20%, #312e81 0, transparent 35%),
+                radial-gradient(circle at 80% 50%, #164e63 0, transparent 35%);
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 9px 18px;
+            background: #1e293b;
+            border: 1px solid #38bdf8;
+            color: #7dd3fc;
+            border-radius: 30px;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: clamp(38px, 6vw, 65px);
+            font-weight: 800;
+            margin-bottom: 20px;
+            background: linear-gradient(
+                90deg,
+                #38bdf8,
+                #a78bfa,
+                #f472b6
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 18px;
+            max-width: 650px;
+            line-height: 1.7;
+            margin: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 32px;
+            padding: 14px 28px;
+            background: linear-gradient(90deg, #2563eb, #9333ea);
+            color: white;
+            text-decoration: none;
+            border-radius: 9px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px #6366f155;
+        }
+
+        /* Courses Section */
+
+        .courses {
+            padding: 65px 8%;
+            text-align: center;
+        }
+
+        .courses h2 {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            margin-bottom: 40px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 30px 22px;
+            border-radius: 15px;
+            border: 1px solid #334155;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+            border-color: #38bdf8;
+        }
+
+        .card .emoji {
+            font-size: 38px;
+            margin-bottom: 18px;
+        }
+
+        .card h3 {
+            margin-bottom: 12px;
+            color: #7dd3fc;
+        }
+
+        .card p {
+            color: #94a3b8;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* About Section */
+
+        .about {
+            text-align: center;
+            padding: 55px 20px 75px;
+            background: #111c32;
+        }
+
+        .about h2 {
+            font-size: 30px;
+            margin-bottom: 18px;
+            color: #c4b5fd;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 18px 5%;
+            }
+
+            .logo {
+                font-size: 19px;
+            }
+
+            .hero {
+                padding: 70px 18px;
+            }
+
+            .courses {
+                padding: 45px 6%;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <h1>Hello World!</h1>
-    <h2>My first Jenkins CI/CD project</h2>
+
+    <nav>
+        <div class="logo">The <span>DevSecOps</span> Lab</div>
+        <a href="#about">About Us</a>
+    </nav>
+
+    <section class="hero">
+
+        <div class="tag">
+            🚀 Learn • Build • Deploy • Secure
+        </div>
+
+        <h1>The DevSecOps Lab</h1>
+
+        <p>
+            Empowering the next generation of engineers
+            with practical DevOps, Cloud and Automation skills.
+            Learn modern technologies and build real-world projects.
+        </p>
+
+        <a href="#courses" class="btn">
+            Explore Technologies →
+        </a>
+
+    </section>
+
+    <section class="courses" id="courses">
+
+        <h2>Explore Our Technologies</h2>
+
+        <p class="subtitle">
+            Build your future with industry-relevant skills.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="emoji">🐧</div>
+                <h3>Linux</h3>
+                <p>
+                    Master Linux administration,
+                    commands and server management.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🐳</div>
+                <h3>Docker</h3>
+                <p>
+                    Learn containerization and
+                    deploy applications using Docker.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">⚙️</div>
+                <h3>Jenkins</h3>
+                <p>
+                    Automate software builds and
+                    deployments using CI/CD pipelines.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">☁️</div>
+                <h3>AWS Cloud</h3>
+                <p>
+                    Explore cloud infrastructure,
+                    EC2, networking and deployments.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🔧</div>
+                <h3>Git & GitHub</h3>
+                <p>
+                    Understand version control,
+                    collaboration and source code management.
+                </p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">📊</div>
+                <h3>Monitoring</h3>
+                <p>
+                    Monitor infrastructure and
+                    applications using modern tools.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2>Learn by Doing</h2>
+
+        <p>
+            At The DevSecOps Lab, we believe in practical learning.
+            Our goal is to help aspiring engineers understand
+            real-world technologies, automate workflows and
+            build the confidence to become industry-ready professionals.
+        </p>
+
+    </section>
+
+    <footer>
+        © 2026 The DevSecOps Lab. All Rights Reserved.
+        <br><br>
+        Learn Today. Automate Tomorrow. Innovate Always.
+    </footer>
+
 </body>
 </html>
+
